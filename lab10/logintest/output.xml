@@ -1,0 +1,594 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.7 on win32)" generated="2025-09-14T00:22:13.701858" rpa="false" schemaversion="5">
+<suite id="s1" name="Invalid" source="D:\663380232-2\lab10\logintest\Invalid.robot">
+<test id="s1-t1" name="Open Event Registration Page" line="6">
+<kw name="Open Event Registration Page" owner="resource">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-14T00:22:13.964809" level="INFO">Opening browser 'Chrome' to base url 'file:///C:/Users/NITRO/Downloads/Starterfiles/Starterfiles/Lab10/Registration.html'.</msg>
+<arg>${EVENT PAGE URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-14T00:22:13.964470" elapsed="1.196181"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-14T00:22:15.160930" elapsed="0.031108"/>
+</kw>
+<kw name="Set Selenium Speed" owner="SeleniumLibrary">
+<arg>${DELAY}</arg>
+<doc>Sets the delay that is waited after each Selenium command.</doc>
+<status status="PASS" start="2025-09-14T00:22:15.192252" elapsed="0.000266"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2025-09-14T00:22:17.204767" level="INFO">Current page contains text 'Event Registration'.</msg>
+<arg>Event Registration</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2025-09-14T00:22:15.192626" elapsed="2.012282"/>
+</kw>
+<doc>เปิดหน้า Event Registration</doc>
+<status status="PASS" start="2025-09-14T00:22:13.963757" elapsed="3.241260"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-09-14T00:22:17.205361" elapsed="3.676803"/>
+</kw>
+<status status="PASS" start="2025-09-14T00:22:13.962942" elapsed="6.919602"/>
+</test>
+<test id="s1-t2" name="Empty First Name" line="10">
+<kw name="Open Event Registration Page" owner="resource">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-14T00:22:20.883876" level="INFO">Opening browser 'Chrome' to base url 'file:///C:/Users/NITRO/Downloads/Starterfiles/Starterfiles/Lab10/Registration.html'.</msg>
+<arg>${EVENT PAGE URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-14T00:22:20.883654" elapsed="2.173373"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-14T00:22:23.057251" elapsed="1.038845"/>
+</kw>
+<kw name="Set Selenium Speed" owner="SeleniumLibrary">
+<arg>${DELAY}</arg>
+<doc>Sets the delay that is waited after each Selenium command.</doc>
+<status status="PASS" start="2025-09-14T00:22:24.096291" elapsed="0.000235"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2025-09-14T00:22:26.115047" level="INFO">Current page contains text 'Event Registration'.</msg>
+<arg>Event Registration</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2025-09-14T00:22:24.096601" elapsed="2.018738"/>
+</kw>
+<doc>เปิดหน้า Event Registration</doc>
+<status status="PASS" start="2025-09-14T00:22:20.883371" elapsed="5.232077"/>
+</kw>
+<kw name="Input Last Name" owner="resource">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-14T00:22:26.116267" level="INFO">Typing text 'Sodsai' into text field 'id:lastname'.</msg>
+<arg>id:lastname</arg>
+<arg>${lastname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-14T00:22:26.116004" elapsed="3.078888"/>
+</kw>
+<arg>Sodsai</arg>
+<status status="PASS" start="2025-09-14T00:22:26.115781" elapsed="3.079275"/>
+</kw>
+<kw name="Input Email" owner="resource">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-14T00:22:29.195793" level="INFO">Typing text 'somsri@kkumail.com' into text field 'id:email'.</msg>
+<arg>id:email</arg>
+<arg>${email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-14T00:22:29.195613" elapsed="3.089095"/>
+</kw>
+<arg>somsri@kkumail.com</arg>
+<status status="PASS" start="2025-09-14T00:22:29.195377" elapsed="3.089480"/>
+</kw>
+<kw name="Input Phone" owner="resource">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-14T00:22:32.285952" level="INFO">Typing text '081-001-1234' into text field 'id:phone'.</msg>
+<arg>id:phone</arg>
+<arg>${phone}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-14T00:22:32.285749" elapsed="3.073292"/>
+</kw>
+<arg>081-001-1234</arg>
+<status status="PASS" start="2025-09-14T00:22:32.285441" elapsed="3.073748"/>
+</kw>
+<kw name="Click Register Button" owner="resource">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-14T00:22:35.359891" level="INFO">Clicking button 'id:registerButton'.</msg>
+<arg>id:registerButton</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-14T00:22:35.359750" elapsed="3.056793"/>
+</kw>
+<status status="PASS" start="2025-09-14T00:22:35.359524" elapsed="3.057153"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2025-09-14T00:22:38.417199" level="INFO">Verifying element 'id:errors' contains exact text '*Please enter your first name!!'.</msg>
+<arg>id:errors</arg>
+<arg>*Please enter your first name!!</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2025-09-14T00:22:38.416988" elapsed="2.017744"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-09-14T00:22:40.435194" elapsed="3.076929"/>
+</kw>
+<status status="PASS" start="2025-09-14T00:22:20.882986" elapsed="22.629461"/>
+</test>
+<test id="s1-t3" name="Empty Last Name" line="19">
+<kw name="Open Event Registration Page" owner="resource">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-14T00:22:43.513664" level="INFO">Opening browser 'Chrome' to base url 'file:///C:/Users/NITRO/Downloads/Starterfiles/Starterfiles/Lab10/Registration.html'.</msg>
+<arg>${EVENT PAGE URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-14T00:22:43.513466" elapsed="2.146565"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-14T00:22:45.660260" elapsed="1.036431"/>
+</kw>
+<kw name="Set Selenium Speed" owner="SeleniumLibrary">
+<arg>${DELAY}</arg>
+<doc>Sets the delay that is waited after each Selenium command.</doc>
+<status status="PASS" start="2025-09-14T00:22:46.697007" elapsed="0.000340"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2025-09-14T00:22:48.712000" level="INFO">Current page contains text 'Event Registration'.</msg>
+<arg>Event Registration</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2025-09-14T00:22:46.697487" elapsed="2.014643"/>
+</kw>
+<doc>เปิดหน้า Event Registration</doc>
+<status status="PASS" start="2025-09-14T00:22:43.513225" elapsed="5.199003"/>
+</kw>
+<kw name="Input First Name" owner="resource">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-14T00:22:48.713089" level="INFO">Typing text 'Somsri' into text field 'id:firstname'.</msg>
+<arg>id:firstname</arg>
+<arg>${firstname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-14T00:22:48.712857" elapsed="3.079587"/>
+</kw>
+<arg>Somsri</arg>
+<status status="PASS" start="2025-09-14T00:22:48.712604" elapsed="3.079982"/>
+</kw>
+<kw name="Input Email" owner="resource">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-14T00:22:51.793876" level="INFO">Typing text 'somsri@kkumail.com' into text field 'id:email'.</msg>
+<arg>id:email</arg>
+<arg>${email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-14T00:22:51.793661" elapsed="3.087072"/>
+</kw>
+<arg>somsri@kkumail.com</arg>
+<status status="PASS" start="2025-09-14T00:22:51.793074" elapsed="3.087785"/>
+</kw>
+<kw name="Input Phone" owner="resource">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-14T00:22:54.881833" level="INFO">Typing text '081-001-1234' into text field 'id:phone'.</msg>
+<arg>id:phone</arg>
+<arg>${phone}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-14T00:22:54.881581" elapsed="3.074285"/>
+</kw>
+<arg>081-001-1234</arg>
+<status status="PASS" start="2025-09-14T00:22:54.881221" elapsed="3.074785"/>
+</kw>
+<kw name="Click Register Button" owner="resource">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-14T00:22:57.956749" level="INFO">Clicking button 'id:registerButton'.</msg>
+<arg>id:registerButton</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-14T00:22:57.956592" elapsed="3.065843"/>
+</kw>
+<status status="PASS" start="2025-09-14T00:22:57.956347" elapsed="3.066234"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2025-09-14T00:23:01.023366" level="INFO">Verifying element 'id:errors' contains exact text '*Please enter your last name!!'.</msg>
+<arg>id:errors</arg>
+<arg>*Please enter your last name!!</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2025-09-14T00:23:01.022977" elapsed="2.022334"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-09-14T00:23:03.045869" elapsed="3.069172"/>
+</kw>
+<status status="PASS" start="2025-09-14T00:22:43.512811" elapsed="22.602567"/>
+</test>
+<test id="s1-t4" name="Empty First Name and Last Name" line="28">
+<kw name="Open Event Registration Page" owner="resource">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-14T00:23:06.116482" level="INFO">Opening browser 'Chrome' to base url 'file:///C:/Users/NITRO/Downloads/Starterfiles/Starterfiles/Lab10/Registration.html'.</msg>
+<arg>${EVENT PAGE URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-14T00:23:06.116312" elapsed="2.177665"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-14T00:23:08.294302" elapsed="1.034314"/>
+</kw>
+<kw name="Set Selenium Speed" owner="SeleniumLibrary">
+<arg>${DELAY}</arg>
+<doc>Sets the delay that is waited after each Selenium command.</doc>
+<status status="PASS" start="2025-09-14T00:23:09.328884" elapsed="0.000269"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2025-09-14T00:23:11.341320" level="INFO">Current page contains text 'Event Registration'.</msg>
+<arg>Event Registration</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2025-09-14T00:23:09.329268" elapsed="2.012333"/>
+</kw>
+<doc>เปิดหน้า Event Registration</doc>
+<status status="PASS" start="2025-09-14T00:23:06.116113" elapsed="5.225635"/>
+</kw>
+<kw name="Input Organization" owner="resource">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-14T00:23:11.342754" level="INFO">Typing text 'CS KKU' into text field 'id:organization'.</msg>
+<arg>id:organization</arg>
+<arg>${organization}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-14T00:23:11.342556" elapsed="3.078948"/>
+</kw>
+<arg>CS KKU</arg>
+<status status="PASS" start="2025-09-14T00:23:11.342221" elapsed="3.079467"/>
+</kw>
+<kw name="Input Email" owner="resource">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-14T00:23:14.422531" level="INFO">Typing text 'somsri@kkumail.com' into text field 'id:email'.</msg>
+<arg>id:email</arg>
+<arg>${email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-14T00:23:14.422338" elapsed="3.083472"/>
+</kw>
+<arg>somsri@kkumail.com</arg>
+<status status="PASS" start="2025-09-14T00:23:14.422063" elapsed="3.083882"/>
+</kw>
+<kw name="Input Phone" owner="resource">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-14T00:23:17.506739" level="INFO">Typing text '081-001-1234' into text field 'id:phone'.</msg>
+<arg>id:phone</arg>
+<arg>${phone}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-14T00:23:17.506565" elapsed="3.086181"/>
+</kw>
+<arg>081-001-1234</arg>
+<status status="PASS" start="2025-09-14T00:23:17.506293" elapsed="3.086656"/>
+</kw>
+<kw name="Click Register Button" owner="resource">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-14T00:23:20.594167" level="INFO">Clicking button 'id:registerButton'.</msg>
+<arg>id:registerButton</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-14T00:23:20.593911" elapsed="3.061042"/>
+</kw>
+<status status="PASS" start="2025-09-14T00:23:20.593594" elapsed="3.061549"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2025-09-14T00:23:23.655703" level="INFO">Verifying element 'id:errors' contains exact text '*Please enter your name!!'.</msg>
+<arg>id:errors</arg>
+<arg>*Please enter your name!!</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2025-09-14T00:23:23.655457" elapsed="2.017900"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-09-14T00:23:25.673714" elapsed="3.084732"/>
+</kw>
+<status status="PASS" start="2025-09-14T00:23:06.115737" elapsed="22.643070"/>
+</test>
+<test id="s1-t5" name="Empty Email" line="36">
+<kw name="Open Event Registration Page" owner="resource">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-14T00:23:28.759811" level="INFO">Opening browser 'Chrome' to base url 'file:///C:/Users/NITRO/Downloads/Starterfiles/Starterfiles/Lab10/Registration.html'.</msg>
+<arg>${EVENT PAGE URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-14T00:23:28.759618" elapsed="2.162743"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-14T00:23:30.922634" elapsed="1.037773"/>
+</kw>
+<kw name="Set Selenium Speed" owner="SeleniumLibrary">
+<arg>${DELAY}</arg>
+<doc>Sets the delay that is waited after each Selenium command.</doc>
+<status status="PASS" start="2025-09-14T00:23:31.960683" elapsed="0.000321"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2025-09-14T00:23:33.973787" level="INFO">Current page contains text 'Event Registration'.</msg>
+<arg>Event Registration</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2025-09-14T00:23:31.961131" elapsed="2.012899"/>
+</kw>
+<doc>เปิดหน้า Event Registration</doc>
+<status status="PASS" start="2025-09-14T00:23:28.759418" elapsed="5.214737"/>
+</kw>
+<kw name="Input First Name" owner="resource">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-14T00:23:33.974961" level="INFO">Typing text 'Somsri' into text field 'id:firstname'.</msg>
+<arg>id:firstname</arg>
+<arg>${firstname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-14T00:23:33.974747" elapsed="3.075834"/>
+</kw>
+<arg>Somsri</arg>
+<status status="PASS" start="2025-09-14T00:23:33.974483" elapsed="3.076365"/>
+</kw>
+<kw name="Input Last Name" owner="resource">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-14T00:23:37.051516" level="INFO">Typing text 'Sodsai' into text field 'id:lastname'.</msg>
+<arg>id:lastname</arg>
+<arg>${lastname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-14T00:23:37.051372" elapsed="3.067652"/>
+</kw>
+<arg>Sodsai</arg>
+<status status="PASS" start="2025-09-14T00:23:37.051161" elapsed="3.067996"/>
+</kw>
+<kw name="Input Organization" owner="resource">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-14T00:23:40.119957" level="INFO">Typing text 'CS KKU' into text field 'id:organization'.</msg>
+<arg>id:organization</arg>
+<arg>${organization}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-14T00:23:40.119782" elapsed="3.068093"/>
+</kw>
+<arg>CS KKU</arg>
+<status status="PASS" start="2025-09-14T00:23:40.119485" elapsed="3.068527"/>
+</kw>
+<kw name="Input Phone" owner="resource">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-14T00:23:43.188879" level="INFO">Typing text '081-001-1234' into text field 'id:phone'.</msg>
+<arg>id:phone</arg>
+<arg>${phone}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-14T00:23:43.188659" elapsed="3.067997"/>
+</kw>
+<arg>081-001-1234</arg>
+<status status="PASS" start="2025-09-14T00:23:43.188372" elapsed="3.068416"/>
+</kw>
+<kw name="Click Register Button" owner="resource">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-14T00:23:46.257583" level="INFO">Clicking button 'id:registerButton'.</msg>
+<arg>id:registerButton</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-14T00:23:46.257417" elapsed="3.056852"/>
+</kw>
+<status status="PASS" start="2025-09-14T00:23:46.257135" elapsed="3.057317"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2025-09-14T00:23:49.314965" level="INFO">Verifying element 'id:errors' contains exact text '*Please enter your Email!!'.</msg>
+<msg time="2025-09-14T00:23:52.465760" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-13.png"&gt;&lt;img src="selenium-screenshot-13.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-09-14T00:23:52.465980" level="FAIL">The text of element 'id:errors' should have been '*Please enter your Email!!' but it was '*Please enter your email!!'.</msg>
+<arg>id:errors</arg>
+<arg>*Please enter your Email!!</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="FAIL" start="2025-09-14T00:23:49.314774" elapsed="3.153314">The text of element 'id:errors' should have been '*Please enter your Email!!' but it was '*Please enter your email!!'.</status>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="NOT RUN" start="2025-09-14T00:23:52.468403" elapsed="0.000034"/>
+</kw>
+<status status="FAIL" start="2025-09-14T00:23:28.759100" elapsed="23.709596">The text of element 'id:errors' should have been '*Please enter your Email!!' but it was '*Please enter your email!!'.</status>
+</test>
+<test id="s1-t6" name="Empty Phone Number" line="45">
+<kw name="Open Event Registration Page" owner="resource">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-14T00:23:52.470019" level="INFO">Opening browser 'Chrome' to base url 'file:///C:/Users/NITRO/Downloads/Starterfiles/Starterfiles/Lab10/Registration.html'.</msg>
+<arg>${EVENT PAGE URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-14T00:23:52.469828" elapsed="2.161657"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-14T00:23:54.631701" elapsed="1.035799"/>
+</kw>
+<kw name="Set Selenium Speed" owner="SeleniumLibrary">
+<arg>${DELAY}</arg>
+<doc>Sets the delay that is waited after each Selenium command.</doc>
+<status status="PASS" start="2025-09-14T00:23:55.667720" elapsed="0.000250"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2025-09-14T00:23:57.680277" level="INFO">Current page contains text 'Event Registration'.</msg>
+<arg>Event Registration</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2025-09-14T00:23:55.668073" elapsed="2.012341"/>
+</kw>
+<doc>เปิดหน้า Event Registration</doc>
+<status status="PASS" start="2025-09-14T00:23:52.469592" elapsed="5.210925"/>
+</kw>
+<kw name="Input First Name" owner="resource">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-14T00:23:57.681500" level="INFO">Typing text 'Somsri' into text field 'id:firstname'.</msg>
+<arg>id:firstname</arg>
+<arg>${firstname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-14T00:23:57.681283" elapsed="3.093027"/>
+</kw>
+<arg>Somsri</arg>
+<status status="PASS" start="2025-09-14T00:23:57.680892" elapsed="3.093575"/>
+</kw>
+<kw name="Input Last Name" owner="resource">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-14T00:24:00.775228" level="INFO">Typing text 'Sodsai' into text field 'id:lastname'.</msg>
+<arg>id:lastname</arg>
+<arg>${lastname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-14T00:24:00.775065" elapsed="3.069099"/>
+</kw>
+<arg>Sodsai</arg>
+<status status="PASS" start="2025-09-14T00:24:00.774829" elapsed="3.069558"/>
+</kw>
+<kw name="Input Organization" owner="resource">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-14T00:24:03.845154" level="INFO">Typing text 'CS KKU' into text field 'id:organization'.</msg>
+<arg>id:organization</arg>
+<arg>${organization}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-14T00:24:03.844977" elapsed="3.069105"/>
+</kw>
+<arg>CS KKU</arg>
+<status status="PASS" start="2025-09-14T00:24:03.844733" elapsed="3.069496"/>
+</kw>
+<kw name="Input Email" owner="resource">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-14T00:24:06.915002" level="INFO">Typing text 'somsri@kkumail.com' into text field 'id:email'.</msg>
+<arg>id:email</arg>
+<arg>${email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-14T00:24:06.914817" elapsed="3.082780"/>
+</kw>
+<arg>somsri@kkumail.com</arg>
+<status status="PASS" start="2025-09-14T00:24:06.914564" elapsed="3.083163"/>
+</kw>
+<kw name="Click Register Button" owner="resource">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-14T00:24:09.998428" level="INFO">Clicking button 'id:registerButton'.</msg>
+<arg>id:registerButton</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-14T00:24:09.998280" elapsed="3.056901"/>
+</kw>
+<status status="PASS" start="2025-09-14T00:24:09.998052" elapsed="3.057347"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2025-09-14T00:24:13.055936" level="INFO">Verifying element 'id:errors' contains exact text '*Please enter your Phone Number!!'.</msg>
+<msg time="2025-09-14T00:24:16.188566" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-14.png"&gt;&lt;img src="selenium-screenshot-14.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-09-14T00:24:16.188747" level="FAIL">The text of element 'id:errors' should have been '*Please enter your Phone Number!!' but it was '*Please enter your phone number!!'.</msg>
+<arg>id:errors</arg>
+<arg>*Please enter your Phone Number!!</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="FAIL" start="2025-09-14T00:24:13.055710" elapsed="3.133941">The text of element 'id:errors' should have been '*Please enter your Phone Number!!' but it was '*Please enter your phone number!!'.</status>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="NOT RUN" start="2025-09-14T00:24:16.189934" elapsed="0.000030"/>
+</kw>
+<status status="FAIL" start="2025-09-14T00:23:52.469210" elapsed="23.720955">The text of element 'id:errors' should have been '*Please enter your Phone Number!!' but it was '*Please enter your phone number!!'.</status>
+</test>
+<test id="s1-t7" name="Invalid Phone Number" line="54">
+<kw name="Open Event Registration Page" owner="resource">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-14T00:24:16.191343" level="INFO">Opening browser 'Chrome' to base url 'file:///C:/Users/NITRO/Downloads/Starterfiles/Starterfiles/Lab10/Registration.html'.</msg>
+<arg>${EVENT PAGE URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-14T00:24:16.191168" elapsed="2.178898"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-14T00:24:18.370299" elapsed="1.034641"/>
+</kw>
+<kw name="Set Selenium Speed" owner="SeleniumLibrary">
+<arg>${DELAY}</arg>
+<doc>Sets the delay that is waited after each Selenium command.</doc>
+<status status="PASS" start="2025-09-14T00:24:19.405367" elapsed="0.000328"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2025-09-14T00:24:21.418132" level="INFO">Current page contains text 'Event Registration'.</msg>
+<arg>Event Registration</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2025-09-14T00:24:19.405823" elapsed="2.012462"/>
+</kw>
+<doc>เปิดหน้า Event Registration</doc>
+<status status="PASS" start="2025-09-14T00:24:16.190939" elapsed="5.227478"/>
+</kw>
+<kw name="Input First Name" owner="resource">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-14T00:24:21.419274" level="INFO">Typing text 'Somsri' into text field 'id:firstname'.</msg>
+<arg>id:firstname</arg>
+<arg>${firstname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-14T00:24:21.419052" elapsed="3.083125"/>
+</kw>
+<arg>Somsri</arg>
+<status status="PASS" start="2025-09-14T00:24:21.418783" elapsed="3.083563"/>
+</kw>
+<kw name="Input Last Name" owner="resource">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-14T00:24:24.503386" level="INFO">Typing text 'Sodsai' into text field 'id:lastname'.</msg>
+<arg>id:lastname</arg>
+<arg>${lastname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-14T00:24:24.503101" elapsed="3.073523"/>
+</kw>
+<arg>Sodsai</arg>
+<status status="PASS" start="2025-09-14T00:24:24.502756" elapsed="3.074015"/>
+</kw>
+<kw name="Input Organization" owner="resource">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-14T00:24:27.577588" level="INFO">Typing text 'CS KKU' into text field 'id:organization'.</msg>
+<arg>id:organization</arg>
+<arg>${organization}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-14T00:24:27.577408" elapsed="3.075299"/>
+</kw>
+<arg>CS KKU</arg>
+<status status="PASS" start="2025-09-14T00:24:27.577143" elapsed="3.075707"/>
+</kw>
+<kw name="Input Email" owner="resource">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-14T00:24:30.653707" level="INFO">Typing text 'somsri@kkumail.com' into text field 'id:email'.</msg>
+<arg>id:email</arg>
+<arg>${email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-14T00:24:30.653476" elapsed="3.085104"/>
+</kw>
+<arg>somsri@kkumail.com</arg>
+<status status="PASS" start="2025-09-14T00:24:30.653222" elapsed="3.085505"/>
+</kw>
+<kw name="Input Phone" owner="resource">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-14T00:24:33.739588" level="INFO">Typing text '1234' into text field 'id:phone'.</msg>
+<arg>id:phone</arg>
+<arg>${phone}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-14T00:24:33.739396" elapsed="3.067469"/>
+</kw>
+<arg>1234</arg>
+<status status="PASS" start="2025-09-14T00:24:33.739109" elapsed="3.067901"/>
+</kw>
+<kw name="Click Register Button" owner="resource">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-14T00:24:36.807687" level="INFO">Clicking button 'id:registerButton'.</msg>
+<arg>id:registerButton</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-14T00:24:36.807554" elapsed="3.061147"/>
+</kw>
+<status status="PASS" start="2025-09-14T00:24:36.807340" elapsed="3.061493"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2025-09-14T00:24:39.869292" level="INFO">Verifying element 'id:errors' contains exact text '*Please enter valid Phone Number!!'.</msg>
+<msg time="2025-09-14T00:24:43.005517" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-15.png"&gt;&lt;img src="selenium-screenshot-15.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-09-14T00:24:43.005705" level="FAIL">The text of element 'id:errors' should have been '*Please enter valid Phone Number!!' but it was 'Please enter a valid phone number!!'.</msg>
+<arg>id:errors</arg>
+<arg>*Please enter valid Phone Number!!</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="FAIL" start="2025-09-14T00:24:39.869101" elapsed="3.137624">The text of element 'id:errors' should have been '*Please enter valid Phone Number!!' but it was 'Please enter a valid phone number!!'.</status>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="NOT RUN" start="2025-09-14T00:24:43.007047" elapsed="0.000035"/>
+</kw>
+<status status="FAIL" start="2025-09-14T00:24:16.190574" elapsed="26.816864">The text of element 'id:errors' should have been '*Please enter valid Phone Number!!' but it was 'Please enter a valid phone number!!'.</status>
+</test>
+<doc>ทดสอบการกรอกฟอร์ม Event Registration</doc>
+<status status="FAIL" start="2025-09-14T00:22:13.703321" elapsed="149.304756"/>
+</suite>
+<statistics>
+<total>
+<stat pass="4" fail="3" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Invalid" id="s1" pass="4" fail="3" skip="0">Invalid</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
